@@ -37,14 +37,14 @@ Works with **VS Code** and any VS Code-compatible editor, including:
 
 ### Option 2 — From VSIX
 
-1. Download/obtain the `drotion-1.0.0.vsix` file.
+1. Download/obtain the `drotion-1.0.1.vsix` file.
 2. Open the **Command Palette** (`Ctrl+Shift+P`).
 3. Run **Extensions: Install from VSIX...** and select the file.
 4. Pick **drotion** in the Color Theme picker.
 
 ### Option 3 — Manual (offline)
 
-1. Copy the extension folder (`vyomjain.drotion-1.0.0-universal`) into your editor's extensions directory:
+1. Copy the extension folder (`vyomjain.drotion-1.0.1-universal`) into your editor's extensions directory:
    - **VS Code**: `~/.vscode/extensions/`
    - **VSCodium**: `~/.vscodium/extensions/` (or `~/.config/VSCodium/extensions/`)
    - **Cursor**: `~/.cursor/extensions/`
@@ -56,8 +56,8 @@ Works with **VS Code** and any VS Code-compatible editor, including:
 
 ## Screenshots
 
-| Editor | Sidebar | Terminal |
-|--------|---------|----------|
+| Editor                       | Sidebar                        | Terminal                         |
+| ---------------------------- | ------------------------------ | -------------------------------- |
 | ![Editor](assets/editor.png) | ![Sidebar](assets/sidebar.png) | ![Terminal](assets/terminal.png) |
 
 ---
@@ -83,4 +83,4 @@ Works with **VS Code** and any VS Code-compatible editor, including:
 
 ---
 
-*Feel free to open an issue or pull request if you'd like to improve this theme.*
+_Feel free to open an issue or pull request if you'd like to improve this theme._

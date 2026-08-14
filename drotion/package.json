@@ -1,50 +1,50 @@
 {
-	"name": "drotion",
-	"displayName": "drotion",
-	"description": "drotion - A clean, minimal dark theme inspired by Notion",
-	"publisher": "VyomJain",
-	"icon": "drotion.png",
-	"galleryBanner": {
-		"color": "#191919",
-		"theme": "dark"
-	},
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/VyomJain6904/themes"
-	},
-	"bugs": {
-		"url": "https://github.com/VyomJain6904/themes/issues"
-	},
-	"version": "1.0.0",
-	"license": "MIT",
-	"engines": {
-		"vscode": "^1.10.0"
-	},
-	"keywords": [
-		"notion",
-		"dark",
-		"theme",
-		"color-theme",
-		"minimal"
-	],
-	"categories": [
-		"Themes"
-	],
-	"contributes": {
-		"themes": [
-			{
-				"label": "drotion",
-				"uiTheme": "vs-dark",
-				"path": "theme/notion-color-theme.json"
-			}
-		]
-	},
-	"__metadata": {
-		"id": "351e5a07-4850-41be-84fd-14de9cb362c9",
-		"publisherDisplayName": "VyomJain",
-		"publisherId": "1a579452-f733-40bf-bee0-7bbe6bcd063b",
-		"installedTimestamp": 1786702257116,
-		"targetPlatform": "universal",
-		"size": 4466014
-	}
+  "name": "drotion",
+  "displayName": "drotion",
+  "description": "drotion - A clean, minimal dark theme inspired by Notion",
+  "publisher": "VyomJain",
+  "icon": "drotion.png",
+  "galleryBanner": {
+    "color": "#191919",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/VyomJain6904/themes"
+  },
+  "bugs": {
+    "url": "https://github.com/VyomJain6904/themes/issues"
+  },
+  "version": "1.0.1",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.10.0"
+  },
+  "keywords": [
+    "notion",
+    "dark",
+    "theme",
+    "color-theme",
+    "minimal"
+  ],
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "drotion",
+        "uiTheme": "vs-dark",
+        "path": "theme/notion-color-theme.json"
+      }
+    ]
+  },
+  "__metadata": {
+    "id": "351e5a07-4850-41be-84fd-14de9cb362c9",
+    "publisherDisplayName": "VyomJain",
+    "publisherId": "1a579452-f733-40bf-bee0-7bbe6bcd063b",
+    "installedTimestamp": 1786702257116,
+    "targetPlatform": "universal",
+    "size": 4466014
+  }
 }
